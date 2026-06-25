@@ -1,0 +1,6 @@
+{
+  "name": "Dropshipping Storefront & Fulfillment Simulator",
+  "description": "An interactive simulation of the dropshipping business model, acting as the retail storefront that imports products, sets markups, handles simulated customer orders, and manages direct-to-customer supplier packaging and shipping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
